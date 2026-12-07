@@ -14,11 +14,12 @@ import twistImg9 from "@/assets/Twist-Game-Flow-9.png";
 import mcpimage from "@/assets/mcpimage.png";
 import tuneboyLogo from "@/assets/tuneboy_logo.png";
 import tuneboyAvif from "@/assets/tuneboy.avif";
-import crImg1 from "@/assets/chrome-recorder-1.jpg";
-import crImg2 from "@/assets/chrome-recorder-2.jpg";
-import crImg3 from "@/assets/chrome-recorder-3.jpg";
-import crImg4 from "@/assets/chrome-recorder-4.jpg";
-import crImg5 from "@/assets/chrome-recorder-5.jpg";
+import crImg0 from "@/assets/chrome-recorder-0-title.jpg";
+import crImg1 from "@/assets/chrome-recorder-1-record.jpg";
+import crImg2 from "@/assets/chrome-recorder-2-trim.jpg";
+import crImg3 from "@/assets/chrome-recorder-3-formats.jpg";
+import crImg4 from "@/assets/chrome-recorder-4-library.jpg";
+import crImg5 from "@/assets/chrome-recorder-5-themes.jpg";
 import tillysynth1 from "@/assets/tillysynth-1.png";
 import tillysynth2 from "@/assets/tillysynth-2.png";
 import tillysynth3 from "@/assets/tillysynth-3.png";
@@ -150,7 +151,7 @@ const projects = [
     title: "Chrome Recorder",
     description: "A clean, lightweight Chrome extension that records and saves your browser's audio in real time. It lets users capture any sound from the browser for quick sampling, with an intuitive UI and multiple export options for seamless integration into creative or production workflows. Over 500+ active users.",
     tags: ["Chrome Extensions Architecture", "lame.js", "React", "TypeScript", "Web Audio API"],
-    images: [crImg5, crImg4, crImg2, crImg1, crImg3],
+    images: [crImg0, crImg1, crImg2, crImg3, crImg4, crImg5],
     github: "https://github.com/RobertTylman/Chrome-Record",
     imageFit: "cover" as const,
     webstoreLink: "https://chromewebstore.google.com/detail/chrome-recorder/bfmjmjjaiefmjalpplfjeiiicddojdpf",
